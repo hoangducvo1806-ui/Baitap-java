@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<decorators defaultdir="/WEB-INF/views/decorators">
+	<!-- Bỏ qua các URL tĩnh và URL streaming ảnh nhị phân -->
+	<excludes>
+		<pattern>/image*</pattern>
+		<pattern>/assets/*</pattern>
+		<pattern>/static/*</pattern>
+	</excludes>
+
+	<!-- Áp dụng layout web.jsp cho tất cả các trang người dùng -->
+	<decorator name="web" page="web.jsp">
+		<pattern>/*</pattern>
+	</decorator>
+</decorators>
