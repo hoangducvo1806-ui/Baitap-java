@@ -83,7 +83,7 @@ Nếu dùng SQL Server, bạn mở file `src/main/resources/META-INF/persistence
 1. Mở **Eclipse IDE for Enterprise Java and Web Developers**.
 2. Chọn **File** -> **Import...** -> Chọn **Maven** -> **Existing Maven Projects** -> Bấm **Next**.
 3. Tại mục **Root Directory**, bấm **Browse...** và trỏ đến thư mục:
-   `C:\Users\HOANGDUC\.gemini\antigravity\scratch\user-profile-jpa-sitemesh`
+   `C:\Users\HOANGDUC\scratch\user-profile-jpa-sitemesh`
 4. Bấm **Finish** để Eclipse import và tự động tải thư viện.
 5. Cấu hình Server Tomcat:
    - Tại tab **Servers**, nhấp chuột phải chọn **New** -> **Server** -> Chọn **Apache Tomcat v9.0**.
